@@ -1,0 +1,461 @@
+/**
+ * VDDM Overleaf Integration Styles
+ */
+
+/* VDDM Toolbar Button */
+.vddm-toolbar-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-left: 8px;
+}
+
+.vddm-toolbar-btn:hover {
+  background: #1d4ed8;
+}
+
+.vddm-toolbar-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* VDDM Panel */
+.vddm-panel {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  width: 400px;
+  max-height: calc(100vh - 120px);
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  z-index: 10000;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.vddm-panel.hidden {
+  transform: translateX(420px);
+}
+
+.vddm-panel.minimized .vddm-panel-content {
+  display: none;
+}
+
+/* Panel Header */
+.vddm-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #f9fafb;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.vddm-panel-header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.vddm-panel-controls {
+  display: flex;
+  gap: 4px;
+}
+
+.vddm-btn-icon {
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  color: #6b7280;
+}
+
+.vddm-btn-icon:hover {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+/* Panel Content */
+.vddm-panel-content {
+  max-height: calc(100vh - 200px);
+  overflow-y: auto;
+}
+
+/* Tabs */
+.vddm-tabs {
+  display: flex;
+  background: #f9fafb;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.vddm-tab {
+  flex: 1;
+  padding: 8px 12px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  color: #6b7280;
+  transition: all 0.2s;
+}
+
+.vddm-tab:hover {
+  color: #374151;
+  background: #f3f4f6;
+}
+
+.vddm-tab.active {
+  color: #2563eb;
+  background: white;
+  border-bottom: 2px solid #2563eb;
+}
+
+/* Tab Panels */
+.vddm-tab-content {
+  position: relative;
+}
+
+.vddm-tab-panel {
+  display: none;
+  padding: 16px;
+}
+
+.vddm-tab-panel.active {
+  display: block;
+}
+
+/* Sections */
+.vddm-section {
+  margin-bottom: 20px;
+}
+
+.vddm-section h4 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Buttons */
+.vddm-btn-primary {
+  width: 100%;
+  padding: 8px 16px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.vddm-btn-primary:hover {
+  background: #1d4ed8;
+}
+
+.vddm-btn-secondary {
+  width: 100%;
+  padding: 8px 16px;
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-bottom: 8px;
+}
+
+.vddm-btn-secondary:hover {
+  background: #e5e7eb;
+  border-color: #9ca3af;
+}
+
+.vddm-btn-small {
+  padding: 4px 8px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 11px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.vddm-btn-small:hover {
+  background: #1d4ed8;
+}
+
+/* Form Elements */
+.vddm-checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.vddm-checkbox-group label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #374151;
+  cursor: pointer;
+}
+
+.vddm-checkbox-group input[type="checkbox"] {
+  margin: 0;
+}
+
+input[type="text"], select {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+input[type="text"]:focus, select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 1px #2563eb;
+}
+
+/* Status Messages */
+.vddm-status {
+  padding: 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.vddm-status.loading {
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fcd34d;
+}
+
+.vddm-status.success {
+  background: #d1fae5;
+  color: #065f46;
+  border: 1px solid #34d399;
+}
+
+.vddm-status.error {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #f87171;
+}
+
+/* Results */
+.vddm-results {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.vddm-no-results {
+  text-align: center;
+  color: #6b7280;
+  font-style: italic;
+  padding: 20px;
+}
+
+/* Vulnerabilities */
+.vddm-vulnerability {
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  border-left: 4px solid #d1d5db;
+}
+
+.vddm-vulnerability.low {
+  background: #f0fdf4;
+  border-left-color: #22c55e;
+}
+
+.vddm-vulnerability.medium {
+  background: #fffbeb;
+  border-left-color: #f59e0b;
+}
+
+.vddm-vulnerability.high {
+  background: #fef2f2;
+  border-left-color: #ef4444;
+}
+
+.vddm-vulnerability h5 {
+  margin: 0 0 4px 0;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.vddm-vulnerability p {
+  margin: 0 0 8px 0;
+  font-size: 11px;
+  color: #374151;
+}
+
+.vddm-vulnerability-location {
+  font-size: 10px;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.vddm-recommendations {
+  font-size: 11px;
+}
+
+.vddm-recommendations strong {
+  color: #374151;
+}
+
+.vddm-recommendations ul {
+  margin: 4px 0 0 0;
+  padding-left: 16px;
+}
+
+.vddm-recommendations li {
+  margin-bottom: 2px;
+  color: #4b5563;
+}
+
+/* Defense Matrix */
+.vddm-defense-container {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.vddm-defense-entry {
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 12px;
+  background: #fafafa;
+}
+
+.vddm-defense-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.vddm-defense-header h5 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #111827;
+  flex: 1;
+}
+
+.vddm-defense-category {
+  background: #e0e7ff;
+  color: #3730a3;
+  padding: 2px 6px;
+  border-radius: 12px;
+  font-size: 10px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.vddm-defense-content p {
+  margin: 0;
+  font-size: 12px;
+  color: #374151;
+  line-height: 1.4;
+}
+
+.vddm-defense-meta {
+  display: flex;
+  gap: 12px;
+  margin: 8px 0;
+  font-size: 10px;
+  color: #6b7280;
+}
+
+.vddm-evidence-strength {
+  text-transform: capitalize;
+}
+
+.vddm-defense-actions {
+  margin-top: 8px;
+  text-align: right;
+}
+
+/* Counter */
+.vddm-counter {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 4px;
+}
+
+/* Export Options */
+.vddm-export-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Scrollbar Styling */
+.vddm-panel-content::-webkit-scrollbar,
+.vddm-results::-webkit-scrollbar,
+.vddm-defense-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.vddm-panel-content::-webkit-scrollbar-track,
+.vddm-results::-webkit-scrollbar-track,
+.vddm-defense-container::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.vddm-panel-content::-webkit-scrollbar-thumb,
+.vddm-results::-webkit-scrollbar-thumb,
+.vddm-defense-container::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+.vddm-panel-content::-webkit-scrollbar-thumb:hover,
+.vddm-results::-webkit-scrollbar-thumb:hover,
+.vddm-defense-container::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+  .vddm-panel {
+    width: 350px;
+  }
+}
+
+@media (max-width: 800px) {
+  .vddm-panel {
+    width: 300px;
+    right: 10px;
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "paper": {
+    "doi": "10.5555/your-research-framework-2025",
+    "title": "Your Research Framework: A Comprehensive Approach to [Your Topic]",
+    "authors": [
+      {
+        "name": "Your Name",
+        "email": "your.email@institution.edu",
+        "orcid": "0000-0000-0000-0000"
+      }
+    ],
+    "abstract": "This paper presents a comprehensive framework for [your research area]. The framework addresses key challenges in [specific domain] through [your methodology]. Our findings demonstrate [key results] with implications for [broader impact].",
+    "status": "published",
+    "adversarial_testing_metadata": {
+      "ai_sessions": 15,
+      "objections_identified": 42,
+      "response_development_rate": 0.95,
+      "testing_methodology": "Adversarial AI with Claude instances"
+    }
+  },
+  "defenses": [
+    {
+      "objection_category": "methodological",
+      "objection_keywords": ["methodology", "approach", "validity"],
+      "objection_text": "The proposed methodology has not been validated in similar contexts",
+      "response_text": "This objection overlooks the extensive validation process detailed in Section 4. The methodology was tested across three independent datasets with consistent results (r > 0.87). Additionally, the approach builds upon established methodological foundations while introducing novel refinements that address previous limitations.",
+      "confidence_level": 0.91,
+      "supporting_evidence": [
+        {
+          "type": "empirical",
+          "citation": "Validation results across datasets (Table 3)",
+          "relevance_score": 0.94
+        },
+        {
+          "type": "methodological",
+          "citation": "Methodological foundations (Smith et al., 2020)",
+          "relevance_score": 0.87
+        }
+      ]
+    },
+    {
+      "objection_category": "theoretical",
+      "objection_keywords": ["theory", "framework", "conceptual"],
+      "objection_text": "The theoretical framework lacks sufficient grounding in established theory",
+      "response_text": "This criticism mischaracterizes the theoretical development process. The framework synthesizes insights from 89 peer-reviewed sources across multiple disciplines. Rather than lacking theoretical grounding, the framework provides a novel integration of previously disparate theoretical approaches, addressing gaps that no single existing theory adequately covers.",
+      "confidence_level": 0.88,
+      "supporting_evidence": [
+        {
+          "type": "theoretical",
+          "citation": "Comprehensive literature synthesis (Appendix A)",
+          "relevance_score": 0.92
+        },
+        {
+          "type": "conceptual",
+          "citation": "Theoretical integration methodology",
+          "relevance_score": 0.85
+        }
+      ]
+    },
+    {
+      "objection_category": "empirical",
+      "objection_keywords": ["data", "evidence", "results"],
+      "objection_text": "The empirical evidence is insufficient to support the broad claims made",
+      "response_text": "This objection fails to acknowledge the comprehensive empirical foundation. The research includes: (1) Primary data from 347 participants across 3 studies, (2) Meta-analysis of 23 previous studies, (3) Longitudinal validation over 18 months, and (4) Cross-cultural replication in 4 countries. The convergent evidence strongly supports the framework's claims.",
+      "confidence_level": 0.93,
+      "supporting_evidence": [
+        {
+          "type": "empirical",
+          "citation": "Primary research results (Tables 5-8)",
+          "relevance_score": 0.96
+        },
+        {
+          "type": "meta-analytic",
+          "citation": "Meta-analysis of existing studies (Figure 3)",
+          "relevance_score": 0.89
+        }
+      ]
+    },
+    {
+      "objection_category": "practical",
+      "objection_keywords": ["implementation", "practical", "application"],
+      "objection_text": "The framework is too complex for practical implementation",
+      "response_text": "Implementation complexity concerns are addressed through the tiered implementation model (Section 6). Organizations can adopt the framework progressively: Level 1 (basic principles, 2-week implementation), Level 2 (intermediate tools, 6-week implementation), Level 3 (full framework, 12-week implementation). Pilot studies show 94% successful implementation at Level 1, with clear pathways for advancement.",
+      "confidence_level": 0.90,
+      "supporting_evidence": [
+        {
+          "type": "practical",
+          "citation": "Implementation guide and pilot results (Section 6)",
+          "relevance_score": 0.93
+        },
+        {
+          "type": "empirical",
+          "citation": "Pilot study success rates (Table 9)",
+          "relevance_score": 0.91
+        }
+      ]
+    }
+  ]
+}

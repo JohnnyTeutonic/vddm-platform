@@ -1,0 +1,55 @@
+{
+  "name": "vddm-backend",
+  "version": "1.0.0",
+  "description": "VDDM Platform Backend API",
+  "main": "api/server.js",
+  "scripts": {
+    "start": "node api/server.js",
+    "dev": "nodemon api/server.js",
+    "build": "echo 'Backend build complete'",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "migrate": "knex migrate:latest",
+    "migrate:rollback": "knex migrate:rollback",
+    "seed": "knex seed:run",
+    "lint": "eslint . --ext .js",
+    "lint:fix": "eslint . --ext .js --fix"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0",
+    "compression": "^1.7.4",
+    "express-rate-limit": "^7.1.5",
+    "express-validator": "^7.0.1",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "uuid": "^9.0.1",
+    "dotenv": "^16.4.1",
+    "pg": "^8.11.3",
+    "knex": "^3.1.0",
+    "chromadb": "^1.7.3",
+    "openai": "^4.24.7",
+    "@anthropic-ai/sdk": "^0.24.3",
+    "axios": "^1.6.5",
+    "joi": "^17.12.0",
+    "winston": "^3.11.0",
+    "multer": "^1.4.5-lts.1",
+    "redis": "^4.6.12",
+    "ws": "^8.16.0",
+    "lodash.debounce": "^4.0.8",
+    "crypto": "^1.0.1",
+    "node-cache": "^5.1.2",
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.4",
+    "nodemon": "^3.0.3",
+    "eslint": "^8.57.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
